@@ -1,0 +1,48 @@
+# 本地配置与密钥痕迹（切勿提交）
+配置.json
+.env
+.env.*
+*.pem
+*.key
+
+# 全部用户媒体资源、业务数据库与运行日志（切勿提交）
+资源/
+data/
+待加工/
+工作区/
+成片/
+备忘/
+学习/
+
+# 个人偏好学习与模仿参考素材（切勿提交）
+标准/学习/
+标准/模仿参考/
+标准/偏好标准/学习/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+__pycache__/
+*.pyc
+.claude/settings.local.json
+
+# 临时媒体与缓存
+*.mp4
+*.mov
+*.mkv
+*.m4v
+*.m4a
+*.wav
+*.srt
+*.db
+*.db-wal
+*.db-shm
+*.log
+tmp/
+.tmp/
+
+# 拾帧内置预览片，只跟踪这一段示例
+!/框架/示例/山湖三景.mp4
